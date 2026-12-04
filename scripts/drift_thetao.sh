@@ -9,4 +9,4 @@
 module load conda
 conda activate mom6-tools
 
-mom6-tools_drift diag_config.yml thetao --drift -nw 12
+mom6-tools_drift diag_config.yml thetao --drift --rms -nw 12

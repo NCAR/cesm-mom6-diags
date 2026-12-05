@@ -8,6 +8,7 @@ Case:
 TS:
   start_date: '0052-01-01'
   end_date: '0073-01-01'
+  annual_mean: True
 
 # start and end dates to perform averages
 Avg:
@@ -56,6 +57,12 @@ Obs:
   oce_cat: /glade/campaign/cgd/oce/projects/CESM-MOM6/diagnostics/oce-catalogs/reference-datasets.yml
   # Name of the WOA data in the ocean catalogs
   WOA: woa-2018-tx2_3v2-annual-all
+  # Name of the obs data used by drift.py (if empty: using the WOA value above)
+  Drift: ''
+  # Name of the obs data used by equatorial_comparison.py (if empty: using the WOA value above)
+  Equatorial: ''
+  # Name of the obs data used by TS_levels.py (if empty: using the WOA value above)
+  TS_levels: ''
   # Name of the MLD data in the ocean catalogs
   MLD: mld-deboyer-2023-tx2_3v2
 

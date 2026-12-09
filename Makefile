@@ -9,8 +9,8 @@
 all: diags
 
 .PHONY: diags
-diags: dwbc climo_native climo_z basin_reductions moc moc_sigma2 pht aaiw_pv enso \
-       transports surface equatorial ts_levels stats drift_thetao drift_so tao
+diags: dwbc climo_native climo_z basin_reductions moc moc_sigma2 pht aaiw_pv enso tao \
+       transports surface equatorial ts_levels stats drift_thetao drift_so drift_sigma2
 
 .PHONY: dwbc
 dwbc:
@@ -75,6 +75,10 @@ drift_thetao:
 .PHONY: drift_so
 drift_so:
 	qsub scripts/drift_so.sh
+
+.PHONY: drift_sigma2
+drift_sigma2:
+	qsub scripts/drift_sigma2.sh
 
 .PHONY: tao
 tao:

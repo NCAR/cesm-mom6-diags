@@ -8,6 +8,8 @@ Case:
 TS:
   start_date: '0052-01-01'
   end_date: '0073-01-01'
+  # If True, compute and use weighted annual mean for time series plots. If False,
+  # use monthly data. No effect if the data already have an annual output frequency.
   annual_mean: True
 
 # start and end dates to perform averages

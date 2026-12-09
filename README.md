@@ -160,7 +160,7 @@ This submits `notebooks/run_notebooks.sh` to Casper, which:
 
 | Notebook | Description |
 |---|---|
-| `ts_biases.ipynb` | Temperature and salinity drift and RMS error by region |
+| `ts_biases.ipynb` | Temperature, salinity and sigma2 drift and RMS error by region |
 | `ts_spatial_biases.ipynb` | Temperature and salinity biases at every vertical level, and zonal- and meridional-mean bias sections |
 | `moc.ipynb` | Meridional overturning circulation |
 | `pht.ipynb` | Poleward heat transport |

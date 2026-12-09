@@ -17,7 +17,7 @@ python generate_toc.py
 # generate_intro.py
 python generate_intro.py
 # Run notebooks in parallel (they are independent); one log per notebook
-NOTEBOOKS="ts_biases moc pht mld bld transports equatorial ocean_stats enso aaiw_pv ssh dwbc"
+NOTEBOOKS="ts_biases ts_spatial_biases moc pht mld bld transports equatorial ocean_stats enso aaiw_pv ssh dwbc"
 
 printf '%s\n' $NOTEBOOKS | \
   xargs -P ${NCPUS:-4} -I{} sh -c 'papermill {}.ipynb {}.ipynb > logs_{}.txt 2>&1 && echo "OK   {}" || echo "FAIL {}"'

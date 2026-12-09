@@ -160,12 +160,14 @@ This submits `notebooks/run_notebooks.sh` to Casper, which:
 
 | Notebook | Description |
 |---|---|
-| `ts_biases.ipynb` | Temperature and salinity biases |
+| `ts_biases.ipynb` | Temperature, salinity and sigma2 drift and RMS error by region |
+| `ts_spatial_biases.ipynb` | Temperature and salinity biases at every vertical level, and zonal- and meridional-mean bias sections |
 | `moc.ipynb` | Meridional overturning circulation |
 | `pht.ipynb` | Poleward heat transport |
 | `mld.ipynb` | Mixed layer depth |
 | `bld.ipynb` | Boundary layer depth |
 | `transports.ipynb` | Volume transports |
+| `acc.ipynb` | Drake Passage transport and temperature, salinity and sigma2 drift in the Southern Ocean regions |
 | `equatorial.ipynb` | Equatorial sections |
 | `ocean_stats.ipynb` | Global ocean statistics |
 | `enso.ipynb` | ENSO |

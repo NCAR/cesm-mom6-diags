@@ -18,6 +18,8 @@ python generate_toc.py
 python generate_intro.py
 # ts_biases.ipynb
 papermill ts_biases.ipynb ts_biases.ipynb
+# ts_spatial_biases.ipynb
+papermill ts_spatial_biases.ipynb ts_spatial_biases.ipynb
 # moc.ipynb
 papermill moc.ipynb moc.ipynb
 # pht.ipynb
@@ -28,6 +30,8 @@ papermill mld.ipynb mld.ipynb
 papermill bld.ipynb bld.ipynb
 # transports.ipynb
 papermill transports.ipynb transports.ipynb
+# acc.ipynb
+papermill acc.ipynb acc.ipynb
 # equatorial.ipynb
 papermill equatorial.ipynb equatorial.ipynb
 # ocean_stats.ipynb

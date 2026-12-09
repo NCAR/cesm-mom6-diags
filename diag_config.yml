@@ -57,7 +57,8 @@ Obs:
   oce_cat: /glade/campaign/cgd/oce/projects/CESM-MOM6/diagnostics/oce-catalogs/reference-datasets.yml
   # Name of the WOA data in the ocean catalogs
   WOA: woa-2018-tx2_3v2-annual-all
-  # Name of the obs data used by drift.py (if empty: using the WOA value above)
+  # Name of the obs data used by drift.py (if empty: using the WOA value above),
+  # or 'self' to use the model data as the reference for drift/rms calculations
   Drift: ''
   # Name of the obs data used by equatorial_comparison.py (if empty: using the WOA value above)
   Equatorial: ''

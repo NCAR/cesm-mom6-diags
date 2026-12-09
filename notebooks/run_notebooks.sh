@@ -18,6 +18,8 @@ python generate_toc.py
 python generate_intro.py
 # ts_biases.ipynb
 papermill ts_biases.ipynb ts_biases.ipynb
+# ts_spatial_biases.ipynb
+papermill ts_spatial_biases.ipynb ts_spatial_biases.ipynb
 # moc.ipynb
 papermill moc.ipynb moc.ipynb
 # pht.ipynb

@@ -30,6 +30,8 @@ papermill mld.ipynb mld.ipynb
 papermill bld.ipynb bld.ipynb
 # transports.ipynb
 papermill transports.ipynb transports.ipynb
+# acc.ipynb
+papermill acc.ipynb acc.ipynb
 # equatorial.ipynb
 papermill equatorial.ipynb equatorial.ipynb
 # ocean_stats.ipynb

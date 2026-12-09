@@ -9,8 +9,8 @@
 all: diags
 
 .PHONY: diags
-diags: dwbc climo_native climo_z basin_reductions moc moc_sigma2 pht aaiw_pv enso tao \
-       transports surface equatorial ts_levels stats drift_thetao drift_so drift_sigma2
+diags: dwbc climo_native climo_z basin_reductions moc moc_sigma2 pht aaiw_pv enso transports \
+       surface equatorial ts_levels stats drift_thetao drift_so drift_sigma2 tao zonal_means
 
 .PHONY: dwbc
 dwbc:
@@ -84,6 +84,10 @@ drift_sigma2:
 tao:
 	qsub scripts/tao.sh
 
+.PHONY: zonal_means
+zonal_means:
+	qsub scripts/zonal_means.sh
+
 .PHONY: html
 html:
 	cd notebooks && qsub run_notebooks.sh
@@ -95,4 +99,4 @@ clean_notebooks:
 .PHONY: clean
 clean:
 	rm -rf native ncfiles notebooks PNG z *.o*
-	git checkout notebooks
+	git checkout notebooks/*

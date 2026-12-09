@@ -63,6 +63,8 @@ Obs:
   Equatorial: ''
   # Name of the obs data used by TS_levels.py (if empty: using the WOA value above)
   TS_levels: ''
+  # Name of the obs data used by zonal_means.py (if empty: using the WOA value above)
+  Zonal_Means: ''
   # Name of the MLD data in the ocean catalogs
   MLD: mld-deboyer-2023-tx2_3v2
 

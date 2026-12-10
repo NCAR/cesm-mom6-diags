@@ -8,6 +8,8 @@ Case:
 TS:
   start_date: '0052-01-01'
   end_date: '0073-01-01'
+  # If True, compute and use weighted annual mean for time series plots. If False,
+  # use monthly data. No effect if the data already have an annual output frequency.
   annual_mean: True
 
 # start and end dates to perform averages
@@ -57,7 +59,8 @@ Obs:
   oce_cat: /glade/campaign/cgd/oce/projects/CESM-MOM6/diagnostics/oce-catalogs/reference-datasets.yml
   # Name of the WOA data in the ocean catalogs
   WOA: woa-2018-tx2_3v2-annual-all
-  # Name of the obs data used by drift.py (if empty: using the WOA value above)
+  # Name of the obs data used by drift.py (if empty: using the WOA value above),
+  # or 'self' to use the model data as the reference for drift/rms calculations
   Drift: ''
   # Name of the obs data used by equatorial_comparison.py (if empty: using the WOA value above)
   Equatorial: ''

@@ -8,3 +8,6 @@ notebooks/MOM_parameter_doc.all
 notebooks/_*
 notebooks/.ipynb_checkpoints/*
 notebooks/intro.md
+notebooks/logs_*.txt
+notebooks/climo*
+notebooks/ts/*

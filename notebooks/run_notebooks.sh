@@ -1,7 +1,7 @@
 #!/bin/bash
 #PBS -N notebooks
 #PBS -A NCGD0011
-#PBS -l select=1:ncpus=1:mem=4GB
+#PBS -l select=1:ncpus=12:mem=48GB
 #PBS -l walltime=01:00:00
 #PBS -q casper
 #PBS -j oe
@@ -16,30 +16,12 @@ COMPSET=BLT1850 # BLT1850 or GIAF
 python generate_toc.py
 # generate_intro.py
 python generate_intro.py
-# ts_biases.ipynb
-papermill ts_biases.ipynb ts_biases.ipynb
-# moc.ipynb
-papermill moc.ipynb moc.ipynb
-# pht.ipynb
-papermill pht.ipynb pht.ipynb
-# mld.ipynb
-papermill mld.ipynb mld.ipynb
-# bld.ipynb
-papermill bld.ipynb bld.ipynb
-# transports.ipynb
-papermill transports.ipynb transports.ipynb
-# equatorial.ipynb
-papermill equatorial.ipynb equatorial.ipynb
-# ocean_stats.ipynb
-papermill ocean_stats.ipynb ocean_stats.ipynb
-# enso.ipynb
-papermill enso.ipynb enso.ipynb
-# aaiw_pv.ipynb
-papermill aaiw_pv.ipynb aaiw_pv.ipynb
-# ssh.ipynb
-papermill ssh.ipynb ssh.ipynb
-# model_26N_transect.ipynb
-papermill model_26N_transect.ipynb model_26N_transect.ipynb
+# Run notebooks in parallel (they are independent); one log per notebook
+NOTEBOOKS="ts_biases moc pht mld bld transports equatorial ocean_stats enso aaiw_pv ssh dwbc"
+
+printf '%s\n' $NOTEBOOKS | \
+  xargs -P ${NCPUS:-4} -I{} sh -c 'papermill {}.ipynb {}.ipynb > logs_{}.txt 2>&1 && echo "OK   {}" || echo "FAIL {}"'
+
 # build jupyter book
 cd ../
 jb build notebooks

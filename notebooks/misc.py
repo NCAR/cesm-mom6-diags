@@ -2,7 +2,7 @@ import xarray as xr
 import numpy as np
 from datetime import date
 import matplotlib.pyplot as plt
-import warnings, os
+import warnings, os, re
 import matplotlib
 import getpass
 import netCDF4
@@ -107,6 +107,17 @@ def compute_basin_code():
     codes.append(genBasinMasks(grd[i].geolon, grd[i].geolat, depth[i],
                                 basin_from_file=basin_file))
   return codes
+
+def ref_label(ds, var):
+  """Label of the reference that mom6-tools_drift compared the model against, for plot
+  titles, as drift.py writes it: 'model yrs YYYY-YYYY' when the reference is the model's
+  own mean over those years (--obs self), otherwise 'obs'. Read from the 'obs' attribute
+  of var (or of the file, if var has none)."""
+  ref = str(ds[var].attrs.get('obs', ds.attrs.get('obs', '')))
+  if ref.lower().startswith('self'):
+    years = re.search(r'years ([\d-]+)', ref)
+    return 'model yrs ' + years.group(1) if years else 'model'
+  return 'obs'
 
 def get_heat_transport_obs():
     """Plots model vs obs poleward heat transport for the global, Pacific and Atlantic basins"""

@@ -70,6 +70,10 @@ Obs:
   Zonal_Means: ''
   # Name of the MLD data in the ocean catalogs
   MLD: mld-deboyer-2023-tx2_3v2
+  # Name of the drifter velocity data in the ocean catalogs, compared with the sfc_velocity.py output
+  Drifter: drifter_climo-tx2_3-monthly
+  # Depth (m) of the model velocities computed by sfc_velocity.py and compared with the drifters
+  Drifter_depth: 15.0
 
 # Miscellaneous Arguments and Variables
 Misc:

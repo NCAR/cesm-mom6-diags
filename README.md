@@ -40,6 +40,10 @@ Obs:
   WOA: woa-2018-tx2_3v2-annual-all
   # Name of the MLD data in the ocean catalogs
   MLD: mld-deboyer-2023-tx2_3v2
+  # Name of the drifter velocity data in the ocean catalogs
+  Drifter: drifter_climo-tx2_3-monthly
+  # Depth (m) of the model velocities compared with the drifters
+  Drifter_depth: 15.0
 ```
 
 - `oce_cat`: path to the ocean-related datasets catalog. The latest version of `reference-datasets.yml`

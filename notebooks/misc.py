@@ -47,6 +47,8 @@ diag_config_yml = dcase.full_config
 oce_cat = dcase.oce_cat
 woa_name = dcase.woa
 mld_name = dcase.mld
+drifter_name = dcase.drifter
+drifter_depth = dcase.drifter_depth
 basin_file = dcase.basin_file
 
 # PNG directory written by the mom6-tools scripts; a relative png_dir is

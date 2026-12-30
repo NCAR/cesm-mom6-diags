@@ -14,7 +14,8 @@ import numpy.ma as ma
 # mom6_tools
 from mom6_tools.DiagsCase import DiagsCase
 from mom6_tools.MOM6grid import MOM6grid
-from mom6_tools.m6toolbox import genBasinMasks, expand_path, cime_xmlquery
+from mom6_tools.m6toolbox import expand_path, cime_xmlquery
+from mom6_tools.basin_masks import genBasinMasks
 from mom6_tools.m6plot import myStats, annotateStats
 from mom6_tools.m6plot import xyplot, ztplot
 from mom6_tools.m6toolbox import weighted_temporal_mean

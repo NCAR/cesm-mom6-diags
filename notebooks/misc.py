@@ -1,4 +1,3 @@
-import xarray as xr
 import numpy as np
 from datetime import date
 import matplotlib.pyplot as plt
@@ -8,19 +7,12 @@ import getpass
 import netCDF4
 import intake
 import cartopy.crs as ccrs
-import cartopy.feature
 import cartopy.feature as cfeature
-import numpy.ma as ma
 # mom6_tools
 from mom6_tools.DiagsCase import DiagsCase
-from mom6_tools.MOM6grid import MOM6grid
-from mom6_tools.m6toolbox import expand_path, cime_xmlquery
 from mom6_tools.basin_masks import genBasinMasks
 from mom6_tools.m6plot import myStats, annotateStats
-from mom6_tools.m6plot import xyplot, ztplot
 from mom6_tools.m6toolbox import weighted_temporal_mean
-from mom6_tools.poleward_heat_transport import heatTrans, plotHeatTrans, plotGandW
-import glob
 
 warnings.filterwarnings("ignore")
 matplotlib.rcParams.update({'font.size': 12})
